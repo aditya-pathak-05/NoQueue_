@@ -41,10 +41,10 @@ This frontend delivers a fast, responsive, and student-centric foundation ready 
 - [DART LINK](https://dartpad.dev/?sample=flutter&s=4)
 
 
-- ![INTERFACE- 1](Assets\LandingPage.png)
-- ![INTERFACE- 2](Assets\LandingPage2.png)
-- ![SIGN IN PAGE](Assets\SignInPage.png)
-- ![Login Page](Assets\LogInPage.png)
+- ![INTERFACE- 1](Assets/LandingPage.png)
+- ![INTERFACE- 2](Assets/LandingPage2.png)
+- ![SIGN IN PAGE](Assets/SignInPage.png)
+- ![Login Page](Assets/LogInPage.png)
 
 # CONNECT
 - [LinkedIn](https://www.linkedin.com/in/aditya-pathak-5o7/)
